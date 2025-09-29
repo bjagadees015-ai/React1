@@ -12,11 +12,11 @@ const App = () => {
     <div>
       <ExpenseContext.Provider value={{ Product, setProduct }}>
         <ExpensesTracker />
-        <ExpenseForm />   {/* ✅ Fixed */}
+        <ExpenseForm />
         <ExpenseList />
       </ExpenseContext.Provider>
     </div>
   )
-}+
+};
 
 export default App;
